@@ -1,5 +1,11 @@
 ![](./logo.png)
 
+
+
+**NOTE:** *This project is no longer actively developed. I have personally switched to using [Hyjack](https://github.com/emilaxelsson/hyjack) instead. That said, the project was mostly done anyway, so I expect Hydrogenesis to keep working as long as Hydrogen remains compatible.*
+
+
+
 # Hydrogenesis
 
 [Hydrogen](http://hydrogen-music.org) is great for realistic drum track generation.
